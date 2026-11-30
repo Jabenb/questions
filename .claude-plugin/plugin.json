@@ -1,21 +1,30 @@
 {
-  "name": "questions",
+  "name": "questions-panel",
   "version": "0.7.0",
-  "description": "Questions page: Claude posts its clarifying questions on a browser page in the webhub hub, you answer each one in its own field and send them back with every answer under its question",
-  "author": { "name": "jabenb" },
-  "homepage": "https://github.com/jabenb/claude-questions-pane",
-  "repository": "https://github.com/jabenb/claude-questions-pane",
+  "description": "Questions panel: Claude posts its clarifying questions in a side pane of Claude, you answer each one in its own field and send them back with every answer under its question",
+  "author": {
+    "name": "jabenb"
+  },
+  "homepage": "https://github.com/Jabenb/questions",
+  "repository": "https://github.com/Jabenb/questions",
   "license": "MIT",
-  "keywords": ["questions", "clarifications", "webhub", "mod"],
+  "keywords": [
+    "questions",
+    "clarifications",
+    "pane",
+    "mod"
+  ],
   "types": "./types/index.d.ts",
-  "dependencies": ["webhub@claude-webhub"],
   "userConfig": {
     "language": {
       "type": "string",
       "title": "Language",
-      "description": "Language of the answers message the page sends (the page itself follows the hub): en or ru.",
-      "default": "en",
-      "options": ["en", "ru"]
+      "description": "Language of the pane and of the answers message it sends: en or ru.",
+      "default": "ru",
+      "options": [
+        "en",
+        "ru"
+      ]
     }
   }
 }

@@ -1,12 +1,13 @@
 {
-  "name": "claude-questions-pane",
-  "owner": { "name": "jabenb" },
+  "name": "claude-questions-panel",
+  "owner": {
+    "name": "jabenb"
+  },
   "plugins": [
     {
-      "name": "questions",
+      "name": "questions-panel",
       "source": "./",
-      "description": "Questions page: answer Claude's clarifying questions one by one on a browser page in the webhub hub"
+      "description": "Questions panel: answer Claude's clarifying questions one by one in a side pane of Claude, no browser needed"
     }
-  ],
-  "allowCrossMarketplaceDependenciesOn": ["claude-webhub"]
+  ]
 }

@@ -14,6 +14,6 @@ export type Batch = { id: string; title: string; questions: Question[] }
 
 declare module 'claude-code' {
   interface PluginState {
-    questions: { batches: Shaped<Batch[]>; lastBatchNo: number; collapsed: string[] }
+    'questions-panel': { batches: Shaped<Batch[]>; lastBatchNo: number; collapsed: string[] }
   }
 }
